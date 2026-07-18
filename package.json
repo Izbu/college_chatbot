@@ -1,0 +1,31 @@
+{
+  "name": "sahrdaya-assistant",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Free RAG chatbot for sahrdaya.ac.in",
+  "scripts": {
+    "scrape": "node scripts/scrape.js",
+    "embed": "node scripts/embed.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@xenova/transformers": "^2.17.2",
+    "cheerio": "^1.2.0",
+    "framer-motion": "^11.3.0",
+    "playwright": "^1.45.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.6",
+    "typescript": "^5.5.3",
+    "vite": "^5.3.4"
+  }
+}
